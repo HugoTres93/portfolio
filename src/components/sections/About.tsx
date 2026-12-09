@@ -89,7 +89,7 @@ const About: React.FC = () => {
 
                         <div className="flex gap-4">
                             <a
-                                href="assets/CV-Hugo-TORRES.pdf"
+                                href="assets/CV-Hugo-Torres.pdf"
                                 target="_blank"
                                 className="bg-primary-600 text-white px-6 py-2 rounded-md font-medium hover:bg-primary-700 transition duration-300 flex items-center"
                             >
