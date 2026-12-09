@@ -32,6 +32,11 @@ export const skills: Skill[] = [
         icon: 'devicon-tailwindcss-plain',
     },
     {
+        name: 'Rust',
+        level: 'Acquise',
+        icon: 'devicon-rust-original',
+    },
+    {
         name: 'php',
         level: 'Acquise',
         icon: 'devicon-php-plain',
